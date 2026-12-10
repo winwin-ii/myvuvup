@@ -24,7 +24,7 @@ const router = createRouter({
 // 全域導航守衛：動態變更網頁標題
 router.beforeEach((to, from, next) => {
   if (to.meta.title) {
-    document.title = `${to.meta.title} | 企業級專案`
+    document.title = `${to.meta.title} | 企業級梯骰專案`
   }
   next()
 })

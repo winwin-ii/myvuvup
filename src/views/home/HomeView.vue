@@ -3,7 +3,7 @@
 
 <template>
   <div class="page-container">
-    <h2>歡迎來到企業級 Vue 專案首頁</h2>
+    <h2>::歡迎來到企業級 Vue3 專案首頁::</h2>
     <p>請點擊上方導覽列查看商品列表。</p>
   </div>
 </template>
