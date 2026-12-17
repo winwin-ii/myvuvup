@@ -5,6 +5,7 @@
   <div class="page-container">
     <h2>::Welcome to the Enterprise Vue3 Project Home::</h2>
     <p>..pls click the navigation bar to view the product list..</p>
+        <p>百分之百的正品!</p>
   </div>
 </template>
 
