@@ -3,8 +3,8 @@
 
 <template>
   <div class="page-container">
-    <h2>::歡迎來到企業級 Vue3 專案首頁::</h2>
-    <p>請點擊上方導覽列查看商品列表。</p>
+    <h2>::Welcome to the Enterprise Vue3 Project Home::</h2>
+    <p>..pls click the navigation bar to view the product list..</p>
   </div>
 </template>
 
