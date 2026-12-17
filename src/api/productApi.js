@@ -1,7 +1,7 @@
 import axiosInstance from './axiosInstance'
 
 export const productApi = {
-  getProducts(limit = 3) {
+  getProducts(limit = 6) {
     console.log('getProducts')
     return axiosInstance.get(`/products?limit=${limit}`)
   },
